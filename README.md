@@ -42,6 +42,28 @@ harmonics, and other RF signals.
 Together, these options make this instrument suitable for remotely controlled
 RF troubleshooting and close-field EMI investigation up to 1.79 GHz.
 
+### Quick H51 / 11941A near-field measurement workflow
+
+Use the HP 11941A for magnetic near-field measurements from **9 kHz to
+30 MHz**. Connect its SMA output through the double-shielded cable and the
+Type-N-to-SMA adapter to the H51 N-type input.
+
+1. Press `MENU 2`, then select `EMI SETUP`. Configure the EMI measurement,
+   including the desired EMI resolution bandwidth (9 kHz or 120 kHz) and the
+   11941A field-strength/probe correction.
+2. Press `MENU 2`, then select `EMI DIAGNOSTIC` for the active troubleshooting
+   measurement.
+3. Scan the powered device under test with the probe tip close to suspected
+   sources. Rotate the probe for maximum response; its loop plane should be
+   perpendicular to the magnetic field.
+4. Use `PEAK SEARCH` to put the marker on the largest displayed emission, or
+   move the marker manually to a peak. The marker reports both its frequency
+   and the field strength at the 11941A probe tip in dBµA/m.
+5. Use `NEXT PEAK` to inspect additional emissions. Use MIN/MAX and stored
+   traces when comparing a circuit before and after an EMC fix.
+
+The 11941A is limited to 30 MHz; use the 11940A for higher-frequency work.
+
 ### Original list price
 
 The 1989 HP catalog lists this configuration at **US$9,505**:
